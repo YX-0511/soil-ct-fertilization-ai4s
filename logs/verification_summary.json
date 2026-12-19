@@ -36,5 +36,20 @@
       "interactive network treatment update"
     ],
     "console_severe_errors": 0
+  },
+  "live_pages": {
+    "url": "https://yx-0511.github.io/soil-ct-fertilization-ai4s/",
+    "http_200": [
+      "index.html",
+      "assets/styles.css",
+      "assets/app.js",
+      "data/site-data.js",
+      "assets/figures/fig1a_reproduction.png"
+    ],
+    "headless_edge_smoke_test": "passed",
+    "kpi_cards_rendered": 4,
+    "chart_bars_rendered": 3,
+    "interactive_network_update": "passed",
+    "console_severe_errors": 0
   }
 }

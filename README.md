@@ -7,7 +7,7 @@
 3. 从二值 CT 掩膜到孔隙度、连通性、骨架孔喉图与图表的完整分析代码；
 4. 可部署到 GitHub Pages 的中文交互报告。
 
-静态报告入口为 [`site/index.html`](site/index.html)。页面无外部 CDN 依赖，所有数据与图表都随仓库保存。
+在线报告：[https://yx-0511.github.io/soil-ct-fertilization-ai4s/](https://yx-0511.github.io/soil-ct-fertilization-ai4s/)。仓库源码：[https://github.com/YX-0511/soil-ct-fertilization-ai4s](https://github.com/YX-0511/soil-ct-fertilization-ai4s)。静态入口为 [`site/index.html`](site/index.html)，页面无外部 CDN 依赖，所有数据与图表都随仓库保存。
 
 离线审阅版分析报告见 [`REPORT.md`](REPORT.md)。
 
@@ -140,7 +140,7 @@ git commit -m "Add reproducible soil CT fertilization AI4S workflow"
 gh repo create soil-ct-fertilization-ai4s --public --source=. --remote=origin --push
 ```
 
-当前构建环境没有 `git`、`gh` 或 GitHub 凭据，因此已生成并本地验证 Pages 制品，但无法代替仓库所有者完成远端授权与线上发布；见 `logs/deployment_status.json`。
+项目已于 2026-12-19 推送到公开仓库并完成 GitHub Pages 部署。`main` 分支推送后由 `.github/workflows/pages.yml` 自动上传 `site/`；线上首页、脚本、数据与图表均已通过 HTTP 200 和无头浏览器验证。部署记录见 `logs/deployment_status.json`。
 
 ## 引用与许可边界
 

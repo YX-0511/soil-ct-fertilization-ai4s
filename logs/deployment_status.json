@@ -1,26 +1,31 @@
 {
-  "status": "prepared_not_published",
+  "status": "published",
   "checked_on": "2026-12-19",
+  "repository_url": "https://github.com/YX-0511/soil-ct-fertilization-ai4s",
+  "pages_url": "https://yx-0511.github.io/soil-ct-fertilization-ai4s/",
   "artifact": "site/",
   "workflow": ".github/workflows/pages.yml",
+  "workflow_run_url": "https://github.com/YX-0511/soil-ct-fertilization-ai4s/actions/runs/50490822463",
+  "workflow_result": "success",
   "local_git_repository": {
     "initialized": true,
-    "branch": "main"
+    "branch": "main",
+    "remote": "origin",
+    "synced_with_github": true
   },
-  "local_checks": {
+  "live_checks": {
+    "homepage_http_200": true,
+    "css_http_200": true,
+    "javascript_http_200": true,
+    "data_http_200": true,
+    "figure_http_200": true,
+    "headless_edge_rendered": true,
+    "interactive_network_tested": true,
+    "browser_console_severe_errors": 0
+  },
+  "build_checks": {
     "headless_edge_rendered": true,
     "interactive_controls_tested": true,
     "browser_console_severe_errors": 0
-  },
-  "blocking_environment_facts": [
-    "git executable is not installed in the execution environment",
-    "gh CLI is not installed in the execution environment",
-    "no GitHub token or authenticated GitHub remote is available"
-  ],
-  "required_owner_steps": [
-    "create a GitHub repository",
-    "push this directory to the main branch",
-    "set Settings > Pages > Build and deployment > Source to GitHub Actions",
-    "wait for the Deploy GitHub Pages workflow to complete"
-  ]
+  }
 }
