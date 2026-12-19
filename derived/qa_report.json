@@ -1,0 +1,172 @@
+{
+  "passed": true,
+  "n_checks": 33,
+  "n_passed": 33,
+  "checks": [
+    {
+      "name": "benchmark_row_counts",
+      "passed": true,
+      "detail": "15, 45, 15, 15"
+    },
+    {
+      "name": "benchmark_no_missing_values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "panel_a_stack_consistency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "table1_connection_probability_bounds",
+      "passed": true,
+      "detail": "range=[0.05, 0.56]"
+    },
+    {
+      "name": "distance_reduction_LC",
+      "passed": true,
+      "detail": "30.47% vs published ~30.5%"
+    },
+    {
+      "name": "distance_reduction_JX",
+      "passed": true,
+      "detail": "28.08% vs published ~28.1%"
+    },
+    {
+      "name": "claim_checks_all_verified",
+      "passed": true,
+      "detail": "['verified-summary', 'verified-summary', 'verified-summary', 'verified-summary', 'verified-summary', 'verified', 'verified', 'verified', 'verified', 'verified']"
+    },
+    {
+      "name": "jx_cp_nuance_recorded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "replicate_limitation_recorded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cp_formula_CK",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metrics_reproducible_CK",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cp_formula_NPK",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metrics_reproducible_NPK",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cp_formula_NPKM",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "metrics_reproducible_NPKM",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "cp_bounds_all",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "npk_lowest_ci",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "npkm_most_complex",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pn_validation_all_true",
+      "passed": true,
+      "detail": "{\"npk_lowest_ci_ratio\": true, \"npk_lowest_connection_probability\": true, \"npk_simplest_skeleton\": true, \"npkm_largest_connected_porosity\": true, \"npkm_most_connected_graph\": true, \"npkm_most_junctions\": true}"
+    },
+    {
+      "name": "ct_manifest_runner",
+      "passed": true,
+      "detail": "rows=3"
+    },
+    {
+      "name": "ct_manifest_synthetic_labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "skill_frontmatter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "skill_official_mirror",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "skill_required_sections",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "skill_resource_input-schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "skill_resource_method-notes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "skill_resource_statistical-guardrails",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "skill_resource_run_workflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "site_assets_complete",
+      "passed": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "site_local_links_exist",
+      "passed": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "site_data_json_parse",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "site_provenance_payload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pages_workflow_actions",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

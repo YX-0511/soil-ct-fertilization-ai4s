@@ -1,0 +1,26 @@
+{
+  "status": "prepared_not_published",
+  "checked_on": "2026-12-19",
+  "artifact": "site/",
+  "workflow": ".github/workflows/pages.yml",
+  "local_git_repository": {
+    "initialized": true,
+    "branch": "main"
+  },
+  "local_checks": {
+    "headless_edge_rendered": true,
+    "interactive_controls_tested": true,
+    "browser_console_severe_errors": 0
+  },
+  "blocking_environment_facts": [
+    "git executable is not installed in the execution environment",
+    "gh CLI is not installed in the execution environment",
+    "no GitHub token or authenticated GitHub remote is available"
+  ],
+  "required_owner_steps": [
+    "create a GitHub repository",
+    "push this directory to the main branch",
+    "set Settings > Pages > Build and deployment > Source to GitHub Actions",
+    "wait for the Deploy GitHub Pages workflow to complete"
+  ]
+}

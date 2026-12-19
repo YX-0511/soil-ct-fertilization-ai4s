@@ -1,0 +1,69 @@
+{
+  "skill": "soil-ct-fertilization-pore-network",
+  "skill_path": "C:/Users/yx555/Documents/Codex/2026-12-19/hi/outputs/soil-ct-fertilization-ai4s/skills/soil-ct-fertilization-pore-network",
+  "invocation": "explicit custom skill workflow run",
+  "project_root": "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\outputs\\soil-ct-fertilization-ai4s",
+  "completed_utc": "2026-12-19T12:42:51.573697+00:00",
+  "steps": [
+    {
+      "command": [
+        "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\work\\venv\\Scripts\\python.exe",
+        "analysis/generate_phantoms.py"
+      ],
+      "cwd": "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\outputs\\soil-ct-fertilization-ai4s",
+      "started_utc": "2026-12-19T12:42:36.375961+00:00",
+      "ended_utc": "2026-12-19T12:42:42.984378+00:00",
+      "returncode": 0,
+      "stdout_tail": "Wrote C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\outputs\\soil-ct-fertilization-ai4s\\data\\pn_benchmark_phantoms.npz\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\work\\venv\\Scripts\\python.exe",
+        "analysis/reproduce_ding2025.py"
+      ],
+      "cwd": "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\outputs\\soil-ct-fertilization-ai4s",
+      "started_utc": "2026-12-19T12:42:42.984378+00:00",
+      "ended_utc": "2026-12-19T12:42:45.973839+00:00",
+      "returncode": 0,
+      "stdout_tail": "{\n  \"figures_written\": [\n    \"fig1a_reproduction.png\",\n    \"fig1b_reproduction.png\",\n    \"fig1c_reproduction.png\",\n    \"npkm_effect_sizes.png\",\n    \"pn_graph_metrics.png\",\n    \"pn_network_graphs.png\",\n    \"pn_phantom_projections.png\",\n    \"pn_voxel_metrics.png\",\n    \"table1_heatmaps.png\"\n  ],\n  \"checks\": 10\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\work\\venv\\Scripts\\python.exe",
+        "analysis/analyze_pn_demo.py"
+      ],
+      "cwd": "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\outputs\\soil-ct-fertilization-ai4s",
+      "started_utc": "2026-12-19T12:42:45.973839+00:00",
+      "ended_utc": "2026-12-19T12:42:49.524749+00:00",
+      "returncode": 0,
+      "stdout_tail": "     \"throats\": 10,\n      \"junction_nodes\": 5,\n      \"endpoint_nodes\": 5,\n      \"mean_node_degree\": 2.0,\n      \"cycle_rank\": 1,\n      \"network_spatial_extent_um\": 786.0229004297521\n    },\n    {\n      \"treatment\": \"NPK\",\n      \"spacing_um\": 6.0,\n      \"shape_voxels\": 884736,\n      \"porosity\": 0.039287425853587965,\n      \"surface_connected_porosity\": 0.0022221317997685184,\n      \"isolated_porosity\": 0.03706529405381945,\n      \"connected_to_isolated_ratio\": 0.05995181898575916,\n      \"connection_probability\": 0.03216656049762835,\n      \"pore_components\": 38,\n      \"surface_connected_components\": 1,\n      \"isolated_components\": 37,\n      \"mean_pore_diameter_um\": 22.551542223077494,\n      \"surface_area_density_per_mm\": 4.954208562403549,\n      \"skeleton_voxels\": 36,\n      \"pore_nodes\": 2,\n      \"throats\": 1,\n      \"junction_nodes\": 0,\n      \"endpoint_nodes\": 2,\n      \"mean_node_degree\": 1.0,\n      \"cycle_rank\": 0,\n      \"network_spatial_extent_um\": 225.93804460515275\n    },\n    {\n      \"treatment\": \"NPKM\",\n      \"spacing_um\": 6.0,\n      \"shape_voxels\": 884736,\n      \"porosity\": 0.03587171766493055,\n      \"surface_connected_porosity\": 0.029781765407986112,\n      \"isolated_porosity\": 0.006089952256944444,\n      \"connected_to_isolated_ratio\": 4.890311804008909,\n      \"connection_probability\": 0.6915363138271956,\n      \"pore_components\": 15,\n      \"surface_connected_components\": 1,\n      \"isolated_components\": 14,\n      \"mean_pore_diameter_um\": 21.478288440048576,\n      \"surface_area_density_per_mm\": 4.447089301215278,\n      \"skeleton_voxels\": 399,\n      \"pore_nodes\": 21,\n      \"throats\": 30,\n      \"junction_nodes\": 19,\n      \"endpoint_nodes\": 2,\n      \"mean_node_degree\": 2.857142857142857,\n      \"cycle_rank\": 10,\n      \"network_spatial_extent_um\": 712.2836513636965\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\work\\venv\\Scripts\\python.exe",
+        "analysis/build_site_data.py"
+      ],
+      "cwd": "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\outputs\\soil-ct-fertilization-ai4s",
+      "started_utc": "2026-12-19T12:42:49.524749+00:00",
+      "ended_utc": "2026-12-19T12:42:50.058532+00:00",
+      "returncode": 0,
+      "stdout_tail": "Wrote site payload: 32,204 characters\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\work\\venv\\Scripts\\python.exe",
+        "analysis/validate_project.py"
+      ],
+      "cwd": "C:\\Users\\yx555\\Documents\\Codex\\2026-12-19\\hi\\outputs\\soil-ct-fertilization-ai4s",
+      "started_utc": "2026-12-19T12:42:50.058532+00:00",
+      "ended_utc": "2026-12-19T12:42:51.572229+00:00",
+      "returncode": 0,
+      "stdout_tail": "{\n  \"passed\": true,\n  \"n_checks\": 33,\n  \"n_passed\": 33,\n  \"failed\": []\n}\n",
+      "stderr_tail": ""
+    }
+  ]
+}

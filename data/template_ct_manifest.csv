@@ -1,0 +1,4 @@
+sample_id,site,treatment,replicate,file_path,spacing_um,segmentation_method,threshold,roi_note,provenance
+DEMO_CK_01,DEMO,CK,1,demo_ct_masks/demo_CK.npz,6,deterministic phantom,not-applicable,full synthetic cube,synthetic
+DEMO_NPK_01,DEMO,NPK,1,demo_ct_masks/demo_NPK.npz,6,deterministic phantom,not-applicable,full synthetic cube,synthetic
+DEMO_NPKM_01,DEMO,NPKM,1,demo_ct_masks/demo_NPKM.npz,6,deterministic phantom,not-applicable,full synthetic cube,synthetic

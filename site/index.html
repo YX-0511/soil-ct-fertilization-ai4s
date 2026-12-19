@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="不同施肥方式对土壤孔隙结构影响的 AI4S 可复现研究：土壤显微 CT、孔隙网络模型、论文图表复现与交互探索。">
+  <meta name="theme-color" content="#163f2e">
+  <title>土壤 CT × 孔隙网络 | AI4S 可复现研究</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="返回页面顶部">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>SOIL·CT / AI4S</span>
+      </a>
+      <div class="nav-links">
+        <a href="#question">研究设计</a>
+        <a href="#explore">指标洞察</a>
+        <a href="#reproduce">论文复现</a>
+        <a href="#pn-lab">孔网实验室</a>
+        <a href="#methods">可复现方法</a>
+        <a class="nav-cta" href="#reproduce">查看证据</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div>
+        <p class="eyebrow">AI for Science · 可复现研究工作流</p>
+        <h1>不同施肥方式如何重塑<span>土壤孔隙结构</span>？</h1>
+        <p class="hero-lead">把长期定位试验的显微 CT 图像、连通域统计和孔隙网络模型连成一条可核查的分析链：从已发表图表出发，到可交互的孔网指标，再到可复用的项目 SKILL。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#explore">开始交互探索 <span aria-hidden="true">→</span></a>
+          <a class="btn" href="#reproduce">查看复现图表</a>
+        </div>
+        <p class="evidence-note"><span>本报告严格区分：出版社表格精确值、图 1 矢量数字化值、确定性合成 CT 示例体。合成体只验证工作流，不作为田间实测结论。</span></p>
+      </div>
+
+      <div class="hero-visual" aria-label="土壤孔隙网络示意图">
+        <div class="orbital-card">
+          <svg class="hero-network" viewBox="0 0 520 520" role="img" aria-label="由节点和喉道组成的土壤孔隙网络">
+            <g>
+              <line class="edge" x1="82" y1="346" x2="170" y2="292"/>
+              <line class="edge" x1="170" y1="292" x2="262" y2="314"/>
+              <line class="edge" x1="262" y1="314" x2="358" y2="254"/>
+              <line class="edge" x1="358" y1="254" x2="442" y2="292"/>
+              <line class="edge" x1="170" y1="292" x2="188" y2="190"/>
+              <line class="edge" x1="188" y1="190" x2="286" y2="144"/>
+              <line class="edge" x1="286" y1="144" x2="358" y2="254"/>
+              <line class="edge" x1="286" y1="144" x2="390" y2="112"/>
+              <line class="edge" x1="262" y1="314" x2="234" y2="402"/>
+              <line class="edge" x1="234" y1="402" x2="338" y2="424"/>
+              <line class="edge" x1="338" y1="424" x2="358" y2="254"/>
+              <line class="edge" x1="188" y1="190" x2="116" y2="132"/>
+              <line class="edge" x1="116" y1="132" x2="286" y2="144"/>
+            </g>
+            <g>
+              <circle class="node pulse" cx="82" cy="346" r="8"/>
+              <circle class="node junction pulse" cx="170" cy="292" r="13"/>
+              <circle class="node junction" cx="262" cy="314" r="16"/>
+              <circle class="node junction pulse" cx="358" cy="254" r="14"/>
+              <circle class="node" cx="442" cy="292" r="8"/>
+              <circle class="node junction" cx="188" cy="190" r="12"/>
+              <circle class="node junction pulse" cx="286" cy="144" r="15"/>
+              <circle class="node" cx="390" cy="112" r="8"/>
+              <circle class="node" cx="234" cy="402" r="8"/>
+              <circle class="node junction" cx="338" cy="424" r="11"/>
+              <circle class="node" cx="116" cy="132" r="8"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hero-badge badge-a"><strong>5 × 3</strong>试验点 × 施肥处理</div>
+        <div class="hero-badge badge-b"><strong>96³ voxels</strong>确定性 3D 孔网基准体</div>
+        <div class="hero-badge badge-c"><strong>SKILL-driven</strong>规则、脚本、质量门禁</div>
+      </div>
+    </section>
+
+    <div class="stat-strip" aria-label="研究规模">
+      <div class="stat-item"><strong>3</strong><span>CK · NPK · NPKM</span></div>
+      <div class="stat-item"><strong>5</strong><span>中国长期定位试验点</span></div>
+      <div class="stat-item"><strong>12–34 年</strong><span>施肥处理持续时间</span></div>
+      <div class="stat-item"><strong>2 篇</strong><span>复现 + 孔网方法基准论文</span></div>
+    </div>
+
+    <section class="section section-compact" id="question">
+      <p class="section-kicker">01 · 研究发现</p>
+      <div class="section-head-row">
+        <h2>有机无机配施带来更连续、更复杂的孔隙系统</h2>
+        <p class="section-intro">在五个长期试验点，NPKM 相对不施肥对照总体提高了图像孔隙度、表面积密度和孔隙连通性，并缩短了局部土体到孔隙的距离；单独施化肥的效应更依赖站点与指标。</p>
+      </div>
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div style="height: 2.2rem"></div>
+      <p class="section-kicker">从问题到证据</p>
+      <div class="workflow-grid">
+        <article class="flow-card"><h3>预处理</h3><p>ROI 固定、阈值/分割留痕、各向同性间距检查与二值化。</p></article>
+        <article class="flow-card"><h3>孔隙体积</h3><p>总孔隙度、表面连通孔隙、孤立孔隙与 C/I 比。</p></article>
+        <article class="flow-card"><h3>孔径与距离</h3><p>三类孔径孔隙度、距孔隙距离与距离变换孔径代理。</p></article>
+        <article class="flow-card"><h3>连通性</h3><p>连接概率 CP、连通分量与表面积密度。</p></article>
+        <article class="flow-card"><h3>孔网骨架</h3><p>骨架化、节点/喉道压缩、交汇度与独立环路数。</p></article>
+        <article class="flow-card"><h3>统计与发布</h3><p>以试验样为单元、保留显著字母与证据等级，输出静态网页。</p></article>
+      </div>
+
+      <div class="provenance-grid">
+        <div class="provenance-card"><strong>第一层 · 精确转录</strong><span>Table 1 的均值与显著性字母直接来自出版社 PDF。</span></div>
+        <div class="provenance-card blue"><strong>第二层 · 矢量数字化</strong><span>Figure 1 柱高与可见误差条来自 PDF 矢量几何，不伪造原始重复样本。</span></div>
+        <div class="provenance-card warn"><strong>第三层 · 示例计算</strong><span>三维孔隙体为确定性合成数据，仅用于验证连通域、骨架与交互工作流。</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="explore">
+      <p class="section-kicker">02 · 交互探索</p>
+      <h2>切换站点与指标，读出一条更完整的证据链</h2>
+      <p class="section-intro">柱高来自已发表 Table 1 或 Figure 1 的矢量数字化值；柱上字母保留原论文的显著性分组。共享相同字母表示在 P &lt; 0.05 水平上差异不显著。</p>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3 id="metricTitle">图像孔隙度</h3>
+            <p class="panel-sub" id="metricSub">表面连通孔隙与孤立孔隙之和</p>
+          </div>
+          <div class="segmented" id="siteButtons" aria-label="选择试验点"></div>
+        </div>
+        <div class="explorer-controls">
+          <div class="segmented" id="metricButtons" aria-label="选择孔隙指标"></div>
+          <div class="segmented" id="treatmentLegend" aria-hidden="true"></div>
+        </div>
+        <div class="chart-wrap">
+          <svg id="metricChart" class="metric-chart" role="img" aria-live="polite" aria-label="施肥处理指标柱状图"></svg>
+        </div>
+        <div class="explorer-insight" id="explorerInsight"></div>
+      </div>
+    </section>
+
+    <section class="section" id="reproduce">
+      <p class="section-kicker">03 · 已发表图表复现</p>
+      <h2>把论文的图 1 与表 1 变成可检查的复现制品</h2>
+      <p class="section-intro">主基准采用 Ding 等（2025，Communications Earth &amp; Environment）开放获取论文；方法学与解释背景采用 Yu 等（2018）的同步辐射 CT + 孔隙网络模型研究。</p>
+
+      <div class="panel">
+        <div class="figure-tabs" id="figureTabs" role="tablist" aria-label="复现图表切换"></div>
+        <div class="figure-stage">
+          <div class="figure-canvas"><img id="figureImage" src="assets/figures/fig1a_reproduction.png" alt="论文 Figure 1a 复现图"></div>
+          <aside class="figure-caption" aria-live="polite">
+            <span class="tag green" id="figureTag">VECTOR DIGITISED</span>
+            <h3 id="figureTitle">Figure 1a · 孔隙度拆分</h3>
+            <p id="figureText"></p>
+            <p id="figureExtra"></p>
+          </aside>
+        </div>
+      </div>
+
+      <div class="caveat-box">
+        <div class="caveat"><strong>为什么没有重新跑原始重复样本 ANOVA？</strong>论文给出的 Figshare 文件在当前环境返回 HTTP 403，无法取得作者原始工作簿；因此本项目只复现能从出版图/表严格推导的结果，不把数字化均值伪装成原始重复。</div>
+        <div class="caveat"><strong>一处需要保留的统计细微差别</strong>JX 站连接概率：NPKM 为 0.24 ab，Control 为 0.07 b，按原文显著性字母二者共享 b；显著提升的是 NPK 0.44 a 相对 Control。报告已自动记录这一点。</div>
+      </div>
+    </section>
+
+    <section class="section section-compact" id="table-explorer">
+      <p class="section-kicker">Table 1 · 精确数值与分组字母</p>
+      <h2>表 1 交互矩阵</h2>
+      <p class="section-intro">选择指标与站点查看精确转录值。颜色只用于比较同一指标内的相对高低，不携带额外显著性含义；显著性以字母为准。</p>
+      <div class="panel">
+        <div class="panel-body">
+          <div class="table-toolbar">
+            <div class="segmented" id="tableMetricButtons" aria-label="选择表格指标"></div>
+            <select id="tableSite" class="select-control" aria-label="筛选站点"><option value="all">全部 5 个站点</option></select>
+          </div>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead><tr><th>站点</th><th>处理</th><th id="tableMetricHead">表面积密度</th><th>证据</th></tr></thead>
+              <tbody id="tableBody"></tbody>
+            </table>
+          </div>
+          <p class="table-note">来源：Ding et al. (2025), Table 1。字母为原论文显著性分组。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pn-lab">
+      <p class="section-kicker">04 · 孔隙网络实验室</p>
+      <h2>从体素掩膜到孔喉网络：把“连通性”算出来、画出来</h2>
+      <p class="section-intro">下方是 96³ 体素、6 µm 间距的确定性合成孔隙体。它复现 Yu 等（2018）论文中的定性模式：单施 NPK 造成孤立孔隙增加与网络简化，NPKM 则形成更连通、更多交汇与环路的孔网。</p>
+
+      <div class="synthetic-banner"><strong>示例数据</strong><span>合成体用于验证算法与交互展示；真实科研结论必须替换为经过分割与质控的实测 CT 掩膜。</span></div>
+
+      <div class="pn-shell">
+        <article class="pn-card">
+          <div class="pn-card-header">
+            <h3>三维孔隙投影</h3>
+            <div class="segmented" id="pnTreatmentButtons" aria-label="选择处理"></div>
+          </div>
+          <div class="pn-card-header" style="padding-top: 0">
+            <div class="segmented" id="pnViewButtons" aria-label="选择投影方向">
+              <button class="active" data-view="xy">XY</button><button data-view="xz">XZ</button><button data-view="yz">YZ</button>
+            </div>
+            <span class="tag green">SURFACE-CONNECTED</span>
+          </div>
+          <div class="slice-stage">
+            <img id="pnProjection" src="assets/figures/pn_projections/pn_CK_xy.png" alt="CK 处理 XY 方向最大强度投影">
+            <span class="slice-caption" id="pnSliceCaption">CK · XY 投影</span>
+          </div>
+          <div class="zoom-control"><span>放大</span><input id="pnZoom" type="range" min="100" max="180" value="100" aria-label="缩放孔隙投影"><span id="pnZoomValue">100%</span></div>
+        </article>
+
+        <article class="pn-card light">
+          <div class="pn-card-header"><h3>量化指标</h3><span class="tag amber">SYNTHETIC</span></div>
+          <div class="pn-metrics-grid" id="pnMetricGrid"></div>
+          <div class="panel-body" style="padding-top:0">
+            <img id="pnMetricsSummary" src="assets/figures/pn_voxel_metrics.png" alt="合成孔隙体体积与连接概率指标图">
+          </div>
+        </article>
+      </div>
+
+      <div style="height:1rem"></div>
+
+      <div class="pn-shell">
+        <article class="pn-card light">
+          <div class="panel-header"><div><h3>可旋转孔喉网络</h3><p class="panel-sub">拖动旋转；节点大小随度数增加，琥珀色为交汇节点</p></div></div>
+          <div class="network-wrap"><svg id="networkSvg" class="network-svg" viewBox="0 0 800 520" role="img" aria-label="可旋转的孔隙网络图"></svg></div>
+          <div class="network-toolbar">
+            <label class="check-label"><input id="networkAuto" type="checkbox" checked> 自动旋转</label>
+            <span id="networkSummary"></span>
+            <button class="mini-btn" id="networkReset" type="button">重置视角</button>
+          </div>
+        </article>
+
+        <article class="pn-card light">
+          <div class="panel-header"><div><h3>骨架图复杂度</h3><p class="panel-sub">只统计表面连通孔隙；孤立孔隙不进入孔喉图</p></div></div>
+          <div class="panel-body">
+            <img src="assets/figures/pn_graph_metrics.png" alt="合成孔隙体的孔喉图复杂度指标">
+            <p class="table-note">度数为 2 的骨架链压缩为喉道；交汇节点度 ≥ 3；环路数 = E − V + C。该紧凑图适合筛查与教学，若需半径分布或渗流模拟，应使用专用最大球 PNM 软件。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="methods">
+      <p class="section-kicker">05 · 可复现方法与质量门禁</p>
+      <h2>自建 SKILL 把方法、脚本与检查标准放进同一个仓库</h2>
+      <p class="section-intro">项目遵循 OpenAI Codex Agent Skills 目录规范：根目录提供交付镜像 <code>skills/soil-ct-fertilization-pore-network/</code>，同时按官方仓库作用域放入 <code>.agents/skills/soil-ct-fertilization-pore-network/</code>。两处 SKILL.md 由测试保证一致。</p>
+
+      <div class="code-grid">
+        <div class="file-tree" aria-label="项目目录结构">
+          <span class="folder">soil-ct-fertilization-ai4s/</span><br>
+          ├── <span class="accent">skills/</span>soil-ct-fertilization-pore-network/<br>
+          │&nbsp;&nbsp;&nbsp;├── SKILL.md<br>
+          │&nbsp;&nbsp;&nbsp;├── references/<br>
+          │&nbsp;&nbsp;&nbsp;└── scripts/run_workflow.py<br>
+          ├── <span class="accent">.agents/skills/</span>… <span style="opacity:.65">官方发现镜像</span><br>
+          ├── analysis/<br>
+          │&nbsp;&nbsp;&nbsp;├── pore_metrics.py<br>
+          │&nbsp;&nbsp;&nbsp;├── reproduce_ding2025.py<br>
+          │&nbsp;&nbsp;&nbsp;├── generate_phantoms.py<br>
+          │&nbsp;&nbsp;&nbsp;├── analyze_pn_demo.py<br>
+          │&nbsp;&nbsp;&nbsp;└── validate_project.py<br>
+          ├── data/ &nbsp;<span style="opacity:.65">派生数据 + CT 清单模板</span><br>
+          ├── derived/ &nbsp;<span style="opacity:.65">指标、图数据、QA</span><br>
+          ├── logs/ &nbsp;<span style="opacity:.65">工作流调用记录</span><br>
+          ├── site/ &nbsp;<span style="opacity:.65">GitHub Pages 静态站</span><br>
+          └── .github/workflows/pages.yml
+        </div>
+        <div class="code-card">
+          <h3>一条命令重跑完整工作流</h3>
+          <pre><code>python skills/soil-ct-fertilization-pore-network/scripts/run_workflow.py --demo
+
+# 用真实 CT 掩膜运行通用入口
+python analysis/run_ct_manifest.py \
+  --manifest data/your_ct_manifest.csv \
+  --output-dir derived/ct_user_results
+
+# 质量门禁
+python analysis/validate_project.py</code></pre>
+          <p style="color:#a9beb4;font-size:.78rem;margin:1rem 0 0">SKILL 明确约束：以试验样/小区为统计单元、禁止体素伪重复、不凭空生成显著性字母、所有合成或数字化数据必须标注证据等级。</p>
+        </div>
+      </div>
+
+      <div class="qa-list">
+        <div class="qa-item"><strong>数据契约</strong><span>3D 二值掩膜、各向同性间距、来源与分割方法留痕。</span></div>
+        <div class="qa-item"><strong>统计边界</strong><span>只对实测重复做推断；不在数字化均值上重跑 ANOVA。</span></div>
+        <div class="qa-item"><strong>复算一致</strong><span>96³ 示例体由脚本重建并复算，CP 与独立公式误差 &lt; 1e−12。</span></div>
+        <div class="qa-item"><strong>发布完整</strong><span>站点文件、图像、JSON 与 Pages Actions 全部纳入自动检查。</span></div>
+      </div>
+    </section>
+
+    <section class="section section-compact" id="interpretation">
+      <p class="section-kicker">06 · 结果解读</p>
+      <h2>怎样理解“更好的孔隙结构”？</h2>
+      <div class="science-grid">
+        <article class="science-story">
+          <h3>不是“总孔隙度越高越好”，而是体积、连通与孔径之间的平衡。</h3>
+          <p>Yu 等（2018）将总孔隙度与 C/I 比视为评价宏观团聚体孔隙响应的关键变量：单施 NPK 可能增加孤立孔隙、降低 C/I 并简化网络；有机物料配施通过输入有机碳、促进团聚与生物活动，形成更连续的网络。Ding 等（2025）进一步显示，NPKM 在五个站点提高了表面积密度，并在 LC/JX 将土体到孔隙的距离缩短约 30.5% 与 28.1%。</p>
+        </article>
+        <div class="science-points">
+          <div class="science-point"><strong>小孔隙响应最一致</strong><span>NPKM 在五个站点均显著提高 &lt;30 µm 孔隙度；30–100 µm 除 LC 外显著；&gt;100 µm 仅在 JX、MC 显著。</span></div>
+          <div class="science-point"><strong>连通指标要看显著性字母</strong><span>NPKM 相对 Control 的连接概率在 GZL、YL、MC 显著；LC 不显著，JX 的 NPKM 与 Control 共享 b，显著的是 NPK。</span></div>
+          <div class="science-point"><strong>结论有尺度边界</strong><span>本基准是 3–5 mm 团聚体 CT；不能直接外推到整块农田的饱和导水率、气体扩散或碳封存速率。</span></div>
+          <div class="science-point"><strong>下一步实测建议</strong><span>纳入小区级重复、固定 ROI、阈值敏感性分析、站点×施肥混合模型；若需传输功能，接入最大球 PNM 与渗流/扩散模拟。</span></div>
+        </div>
+      </div>
+      <div class="citations">
+        <p><strong>主复现论文：</strong>Ding T, Guo Z, Yu Z, Li J, Liu J, Peng X. Soil macropore structure plays divergent roles in fresh and decomposed particulate organic matter. <em>Communications Earth &amp; Environment</em> 6, 648 (2025). DOI: 10.1038/s43247-025-02648-9.</p>
+        <p><strong>孔网方法锚点：</strong>Yu X, Hong C, Peng G, Lu S. Response of pore structures to long-term fertilization by a combination of synchrotron radiation X-ray microcomputed tomography and a pore network model. <em>European Journal of Soil Science</em> 69, 290–302 (2018). DOI: 10.1111/ejss.12513.</p>
+        <p><strong>规范依据：</strong>OpenAI Codex Agent Skills（developers.openai.com/codex/skills）；GitHub Docs “Using custom workflows with GitHub Pages”。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <span>土壤 CT × 施肥管理 · AI4S 可复现研究示例</span>
+      <span>生成日期：2026-12-19 · 静态站点，无外部 CDN 依赖</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:1rem;text-align:center">启用 JavaScript 后可使用交互筛选；全部关键图表和数值也保留在页面与仓库数据文件中。</p></noscript>
+  <script src="data/site-data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

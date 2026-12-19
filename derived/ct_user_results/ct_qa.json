@@ -1,0 +1,17 @@
+{
+  "DEMO_CK_01": {
+    "passed": true,
+    "porosity": 0.028130425347222224,
+    "connection_probability_in_bounds": true
+  },
+  "DEMO_NPK_01": {
+    "passed": true,
+    "porosity": 0.039287425853587965,
+    "connection_probability_in_bounds": true
+  },
+  "DEMO_NPKM_01": {
+    "passed": true,
+    "porosity": 0.03587171766493055,
+    "connection_probability_in_bounds": true
+  }
+}

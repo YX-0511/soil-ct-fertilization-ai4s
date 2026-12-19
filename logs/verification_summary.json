@@ -1,0 +1,40 @@
+{
+  "verified_on": "2026-12-19",
+  "skill": {
+    "name": "soil-ct-fertilization-pore-network",
+    "official_skill_creator_validator": "Skill is valid!",
+    "validated_paths": [
+      "skills/soil-ct-fertilization-pore-network",
+      ".agents/skills/soil-ct-fertilization-pore-network"
+    ]
+  },
+  "python": {
+    "publisher_vector_audit": {
+      "script": "analysis/extract_publisher_vectors.py",
+      "panel_rows": [15, 45, 15],
+      "matches_committed_csv": true
+    },
+    "unit_tests": {
+      "command": "python -m unittest discover -s tests -v",
+      "tests_run": 3,
+      "result": "OK"
+    },
+    "manifest_runner": {
+      "masks_analysed": 3,
+      "provenance": "synthetic"
+    }
+  },
+  "browser": {
+    "engine": "Microsoft Edge 159 headless",
+    "checked_interactions": [
+      "site and metric selector",
+      "distance insight and LC -30.5% check",
+      "JX connection-probability compact-letter nuance",
+      "Figure 1b tab image switch",
+      "Table 1 metric and site filter",
+      "PN treatment and projection switch",
+      "interactive network treatment update"
+    ],
+    "console_severe_errors": 0
+  }
+}

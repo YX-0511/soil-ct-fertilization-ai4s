@@ -1,0 +1,8 @@
+{
+  "npk_lowest_ci_ratio": true,
+  "npk_lowest_connection_probability": true,
+  "npk_simplest_skeleton": true,
+  "npkm_largest_connected_porosity": true,
+  "npkm_most_connected_graph": true,
+  "npkm_most_junctions": true
+}

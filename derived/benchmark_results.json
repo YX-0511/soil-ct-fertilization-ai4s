@@ -1,0 +1,114 @@
+{
+  "reference": {
+    "citation": "Ding et al. (2025), Communications Earth & Environment 6, 648",
+    "doi": "10.1038/s43247-025-02648-9",
+    "role": "Primary open-access benchmark for fertilization × CT pore structure"
+  },
+  "provenance": {
+    "table1": "Exact transcription from publisher PDF, Table 1",
+    "figure1": "Numeric means and visible SE caps digitised from vector objects in publisher Figure 1",
+    "replicates": "Original Figshare file unavailable (HTTP 403); no ANOVA was claimed on reconstructed replicates",
+    "public_code_check": "The data-availability GitHub repository was inspected on 2026-12-19 and contained unrelated documentation files rather than the stated custom analysis code"
+  },
+  "summary": {
+    "surface_area_density_change_mean_pct": 121.5,
+    "connection_probability_change_median_pct": 242.9,
+    "distance_lc_change_pct": -30.5,
+    "distance_jx_change_pct": -28.1,
+    "published_claim_checks": [
+      {
+        "claim": "NPKM changes distance to pores at GZL",
+        "evidence": "169.42 → 133.86 µm (-21.0%)",
+        "status": "verified-summary"
+      },
+      {
+        "claim": "NPKM changes distance to pores at LC",
+        "evidence": "55.73 → 38.75 µm (-30.5%)",
+        "status": "verified-summary"
+      },
+      {
+        "claim": "NPKM changes distance to pores at JX",
+        "evidence": "103.20 → 74.22 µm (-28.1%)",
+        "status": "verified-summary"
+      },
+      {
+        "claim": "NPKM changes distance to pores at MC",
+        "evidence": "92.62 → 81.77 µm (-11.7%)",
+        "status": "verified-summary"
+      },
+      {
+        "claim": "NPKM changes distance to pores at YL",
+        "evidence": "94.84 → 80.00 µm (-15.6%)",
+        "status": "verified-summary"
+      },
+      {
+        "claim": "NPKM increases <30 µm porosity at all five sites",
+        "evidence": "GZL:yes; LC:yes; YL:yes; JX:yes; MC:yes",
+        "status": "verified"
+      },
+      {
+        "claim": "NPKM significantly increases 30–100 µm porosity except at LC",
+        "evidence": "GZL:sig; LC:ns; YL:sig; JX:sig; MC:sig",
+        "status": "verified"
+      },
+      {
+        "claim": "NPKM significantly increases >100 µm porosity at JX and MC",
+        "evidence": "GZL:ns; LC:ns; YL:ns; JX:sig; MC:sig",
+        "status": "verified"
+      },
+      {
+        "claim": "NPKM significantly increases surface area density at all five sites",
+        "evidence": "GZL:sig (+108.3%); LC:sig (+53.1%); YL:sig (+63.9%); JX:sig (+182.4%); MC:sig (+200.0%)",
+        "status": "verified"
+      },
+      {
+        "claim": "NPKM significantly increases connection probability except at LC",
+        "evidence": "GZL:sig (+575.0%); LC:ns (+27.3%); YL:sig (+130.0%); JX:ns (+242.9%); MC:sig (+1020.0%)",
+        "status": "verified",
+        "finding": "JX is non-significant for NPKM vs Control under published letters (0.24 ab vs 0.07 b), although NPK vs Control is significant (0.44 a vs 0.07 b)."
+      }
+    ],
+    "effect_table": [
+      {
+        "site": "GZL",
+        "image_based_porosity_change_pct": 120.2,
+        "surface_area_density_change_pct": 108.3,
+        "connection_probability_change_pct": 575.0,
+        "distance_to_pores_change_pct": -21.0
+      },
+      {
+        "site": "LC",
+        "image_based_porosity_change_pct": 44.4,
+        "surface_area_density_change_pct": 53.1,
+        "connection_probability_change_pct": 27.3,
+        "distance_to_pores_change_pct": -30.5
+      },
+      {
+        "site": "YL",
+        "image_based_porosity_change_pct": 55.1,
+        "surface_area_density_change_pct": 63.9,
+        "connection_probability_change_pct": 130.0,
+        "distance_to_pores_change_pct": -15.6
+      },
+      {
+        "site": "JX",
+        "image_based_porosity_change_pct": 215.7,
+        "surface_area_density_change_pct": 182.4,
+        "connection_probability_change_pct": 242.9,
+        "distance_to_pores_change_pct": -28.1
+      },
+      {
+        "site": "MC",
+        "image_based_porosity_change_pct": 333.7,
+        "surface_area_density_change_pct": 200.0,
+        "connection_probability_change_pct": 1020.0,
+        "distance_to_pores_change_pct": -11.7
+      }
+    ]
+  },
+  "notes": [
+    "Compact letters are published groupings; groups sharing a letter are not significantly different at P < 0.05.",
+    "For JX connection probability, NPKM (0.24 ab) shares b with Control (0.07 b), so NPKM vs Control is not significant under the published letters; NPK (0.44 a) vs Control is significant.",
+    "Digitised values preserve the publisher figure to sub-pixel geometry but do not reconstruct experimental replicates."
+  ]
+}

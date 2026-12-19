@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this workflow, cite the two scientific benchmark papers listed in references."
+title: "Soil CT fertilization pore-network AI4S workflow"
+type: software
+authors:
+  - name: "AI4S course project"
+version: 1.0.0
+date-released: 2026-12-19
+references:
+  - type: article
+    title: "Soil macropore structure plays divergent roles in fresh and decomposed particulate organic matter"
+    authors:
+      - family-names: Ding
+        given-names: Tianyu
+      - family-names: Guo
+        given-names: Zichun
+      - family-names: Yu
+        given-names: Zizhou
+      - family-names: Li
+        given-names: Jiaqi
+      - family-names: Liu
+        given-names: Jianli
+      - family-names: Peng
+        given-names: Xinhua
+    journal: Communications Earth & Environment
+    volume: 6
+    start: 648
+    year: 2025
+    doi: 10.1038/s43247-025-02648-9
+  - type: article
+    title: "Response of pore structures to long-term fertilization by a combination of synchrotron radiation X-ray microcomputed tomography and a pore network model"
+    authors:
+      - family-names: Yu
+        given-names: Xiuling
+      - family-names: Hong
+        given-names: Chen
+      - family-names: Peng
+        given-names: G.
+      - family-names: Lu
+        given-names: Shenggao
+    journal: European Journal of Soil Science
+    volume: 69
+    issue: 2
+    start: 290
+    end: 302
+    year: 2018
+    doi: 10.1111/ejss.12513

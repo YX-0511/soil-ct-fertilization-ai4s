@@ -1,0 +1,16 @@
+{
+  "source_article": {
+    "citation": "Ding T, Guo Z, Yu Z, Li J, Liu J, Peng X. Soil macropore structure plays divergent roles in fresh and decomposed particulate organic matter. Communications Earth & Environment 6, 648 (2025).",
+    "doi": "10.1038/s43247-025-02648-9",
+    "license": "CC BY-NC-ND 4.0"
+  },
+  "method": "Numeric values from vector objects and embedded text in the publisher-rendered Figure 1; Table 1 transcribed from publisher PDF.",
+  "not_original_replicates": true,
+  "notes": [
+    "Digitized panel means are geometry-derived, not source experimental replicates.",
+    "Panel a component errors are not uniquely attributable; se_total_pct uses the outermost visible upper cap as a conservative display guide.",
+    "Figure 1 uses published significance letters, not a recomputation from reconstructed replicates.",
+    "Original Figshare file (ID 56203715) returned HTTP 403 from the execution environment; source availability statement was verified."
+  ],
+  "extracted_on": "2026-12-19"
+}
